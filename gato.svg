@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 420 420">
+<defs>
+<path id="body" d="M96 270Q38 241 73 164L68 68Q68 40 96 52L166 95Q208 86 232 94L303 52Q328 38 329 70L326 159Q356 210 322 252Q302 278 279 281L297 319Q208 356 102 318Z"/>
+<path id="paw" d="M275 291Q267 241 278 210Q284 194 298 200L297 148C298 116 336 119 334 149L330 181Q366 121 384 148Q393 159 378 177L354 206Q373 215 362 232Q371 256 339 273L339 295Z"/>
+<path id="lens" d="M76 153Q120 145 183 154L178 194Q171 222 132 222Q93 222 86 190Z"/>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g stroke="white" stroke-width="27" fill="white"><use href="#body"/><use href="#paw"/><path d="M76 157H313M91 221L46 215M96 238L50 246M80 283Q190 268 339 285L327 351L72 354Z"/></g>
+<g fill="#ff993d" stroke="#241932" stroke-width="8">
+<use href="#body"/>
+<path fill="#ffafa2" stroke="none" d="M90 78L138 108L93 135ZM307 77L263 107L306 135Z"/>
+<path fill="#de602b" stroke="none" d="M154 103Q178 164 175 98L189 97Q209 176 213 96L228 98Q222 162 247 105Q196 87 154 103M66 192L104 204L65 209M67 228L102 232L73 244"/>
+<path fill="#fff1cb" stroke="none" d="M134 269Q112 220 175 211Q200 198 230 214Q289 228 251 283L230 320H153Z"/>
+<path d="M86 218L46 215M89 237L50 246M72 156L302 156M169 168Q198 148 229 169" fill="none"/>
+<g fill="#251b37"><use href="#lens"/><use href="#lens" transform="translate(397 0) scale(-1 1)"/></g>
+<path d="M101 188L124 164M121 203L156 166M236 190L259 166M256 203L290 166" stroke="#65538a" stroke-width="10"/>
+<path d="M188 214L207 214L198 221Z" fill="#241932"/>
+<path d="M171 228Q181 245 198 227Q213 246 228 228" fill="none" stroke-width="6"/>
+<g id="wave"><use href="#paw"/><path fill="none" stroke-width="6" d="M297 200Q339 200 329 221Q326 229 302 226M353 205Q327 200 330 217Q332 229 354 228Q317 223 328 242Q335 251 351 244M303 226Q318 236 313 250"/></g>
+</g>
+<text x="201" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-weight="1000" font-size="65" letter-spacing="-2" font-style="italic" stroke="#241932" stroke-width="15" paint-order="stroke" fill="white">DE BOA</text>
+</g></svg>
+
